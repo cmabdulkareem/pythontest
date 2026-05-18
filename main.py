@@ -1,6 +1,2 @@
-import os
-
-for i in range(10):
-    os.system("start chrome.exe")
-
-print("Done")
+for i in range(100):
+    print(i)
